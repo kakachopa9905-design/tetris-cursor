@@ -1,0 +1,157 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #1a1a2e;
+  color: #eee;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.app {
+  padding: 24px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.header h1 {
+  font-size: 2rem;
+  letter-spacing: 0.1em;
+}
+
+.game-area {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(10, 24px);
+  grid-template-rows: repeat(20, 24px);
+  gap: 1px;
+  background-color: #0f0f1a;
+  border: 3px solid #4a4a6a;
+  padding: 4px;
+}
+
+.cell {
+  width: 24px;
+  height: 24px;
+  background-color: #16213e;
+  border: 1px solid #1f2a44;
+}
+
+/* 테트로미노 블록 색상 */
+.piece-I {
+  background-color: #00f0f0;
+  border-color: #00c8c8;
+}
+
+.piece-O {
+  background-color: #f0f000;
+  border-color: #c8c800;
+}
+
+.piece-T {
+  background-color: #a000f0;
+  border-color: #8000c8;
+}
+
+.piece-S {
+  background-color: #00f000;
+  border-color: #00c800;
+}
+
+.piece-Z {
+  background-color: #f00000;
+  border-color: #c80000;
+}
+
+.piece-J {
+  background-color: #0000f0;
+  border-color: #0000c8;
+}
+
+.piece-L {
+  background-color: #f0a000;
+  border-color: #c88000;
+}
+
+.side-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 180px;
+}
+
+.score-box,
+.help-box {
+  background-color: #16213e;
+  border: 2px solid #4a4a6a;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.score-box h2,
+.help-box h2 {
+  font-size: 1rem;
+  margin-bottom: 8px;
+  color: #a0a0c0;
+}
+
+.score-value {
+  font-size: 2rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+.controls-box {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.btn {
+  padding: 12px 16px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #fff;
+  background-color: #e94560;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #ff6b6b;
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+.help-box ul {
+  list-style: none;
+  line-height: 1.8;
+  font-size: 0.9rem;
+}
+
+kbd {
+  display: inline-block;
+  padding: 2px 6px;
+  background-color: #0f0f1a;
+  border: 1px solid #4a4a6a;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 0.85rem;
+}

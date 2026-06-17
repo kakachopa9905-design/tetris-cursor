@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>테트리스</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>테트리스</h1>
+    </header>
+
+    <main class="game-area">
+      <section class="board-section" aria-label="게임 보드">
+        <div id="board" class="board"></div>
+      </section>
+
+      <aside class="side-panel">
+        <div class="score-box">
+          <h2>점수</h2>
+          <p id="score" class="score-value">0</p>
+        </div>
+
+        <div class="controls-box">
+          <button id="start-btn" type="button" class="btn">시작</button>
+          <button id="restart-btn" type="button" class="btn">재시작</button>
+        </div>
+
+        <div class="help-box">
+          <h2>조작법</h2>
+          <ul>
+            <li><kbd>←</kbd> ArrowLeft : 왼쪽 이동</li>
+            <li><kbd>→</kbd> ArrowRight : 오른쪽 이동</li>
+            <li><kbd>↓</kbd> ArrowDown : 한 칸 빠르게 내리기</li>
+            <li><kbd>↑</kbd> ArrowUp : 회전</li>
+            <li><kbd>Space</kbd> : hard drop (즉시 낙하)</li>
+          </ul>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
